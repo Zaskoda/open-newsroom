@@ -4,6 +4,10 @@ A self-hosted newsroom that watches the world for you and reports back. It reads
 they say into stories, checks the numbers, and puts it on the air: news editions read by a cast of animal reporters,
 with their own voices, on a studio set that runs on any screen in your house.
 
+**[See it on the project page →](https://zaskoda.github.io/open-newsroom/)**
+
+![The studio: Wanda Lust, an octopus, presents The Long Way Round](docs/images/studio-long-way-round.jpg)
+
 > Early days. It runs every day at its author's house; this repository is its first public cut. Expect rough edges.
 
 ## What it does
@@ -21,10 +25,21 @@ with their own voices, on a studio set that runs on any screen in your house.
 - **Watches for trouble.** Storms, quakes, warnings and spikes near your places, with an alert-fatigue guard; urgent
   ones can be pushed to your phone through ntfy.
 - **Runs on your machines.** Any OpenAI-compatible model server (llama.cpp, Ollama, vLLM, LM Studio), or Claude;
-  any OpenAI-compatible speech server (Kokoro-FastAPI out of the box), ElevenLabs, or captions only. SQLite, one
-  `docker compose up`.
+  any OpenAI-compatible speech server (Kokoro-FastAPI out of the box), ElevenLabs, or captions only. SQLite,
+  PostgreSQL, MariaDB or MySQL. One `docker compose up`.
 - **Records itself.** An optional recorder turns each edition into a video for a media library; any edition can be
   exported as a static web page.
+
+## A look around
+
+| | |
+|---|---|
+| ![On the Hour: a storm warning with a map](docs/images/studio-on-the-hour.jpg) | ![Today: world time, your places, the top stories](docs/images/today.jpg) |
+| **On the Hour**, a short update every hour | **Today**, the world and your places at a glance |
+| ![Stories: coverage map and the most covered stories](docs/images/stories.jpg) | ![The cast: anchors and desk reporters](docs/images/cast.jpg) |
+| **Stories**, grouped from every outlet's coverage | **The cast**, each reporter with a face and a voice |
+
+Screenshots from a fresh install with the starter pack. More on the [project page](https://zaskoda.github.io/open-newsroom/).
 
 ## Quick start
 
@@ -39,7 +54,7 @@ docker compose up -d
 ```
 
 `newsroom:install` asks for the address you will open it at, your model server (it lists the server's models), the
-voices, and your home place by name. Then open http://localhost:8080.
+voices, the database, and your home place by name. Then open http://localhost:8080.
 
 Optional parts, as compose profiles:
 
@@ -67,7 +82,7 @@ More: [model providers](docs/MODEL-PROVIDERS.md) · [speech providers](docs/SPEE
 
 ## Built with
 
-Laravel, Inertia and Vue, SQLite, Playwright and ffmpeg for the recorder. Data from the many open sources each pack
+Laravel, Inertia and Vue, Playwright and ffmpeg for the recorder. Data from the many open sources each pack
 lists (USGS, NOAA, Open-Meteo, Wikipedia and others): see each source's own terms.
 
 ## Made with AI

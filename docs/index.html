@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Newsroom: a self-hosted newsroom with animal reporters</title>
+<meta name="description" content="A self-hosted newsroom that watches the world for you and reports back: news editions read by a cast of animal reporters, on any screen in your house.">
+<meta property="og:title" content="Open Newsroom">
+<meta property="og:description" content="A self-hosted newsroom that watches the world for you and reports back.">
+<meta property="og:image" content="https://zaskoda.github.io/open-newsroom/images/studio-long-way-round.jpg">
+<style>
+  :root { --bg: #0b0e17; --panel: #131826; --line: #232a3d; --text: #e9ecf4; --dim: #9aa3b8; --blue: #5aa9ff; --amber: #f5b83d; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+  .logo { font-weight: 700; font-size: 22px; color: var(--text); }
+  .logo span { color: var(--blue); }
+  nav a { margin-left: 22px; color: var(--dim); }
+  .hero { padding: 40px 0 24px; text-align: center; }
+  .hero h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .hero p { color: var(--dim); font-size: 20px; max-width: 720px; margin: 0 auto 28px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600; margin: 4px; }
+  .btn.primary { background: var(--blue); color: #061021; }
+  .btn.ghost { border: 1px solid var(--line); color: var(--text); }
+  .btn:hover { text-decoration: none; filter: brightness(1.1); }
+  .shot { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  .hero .shot { margin-top: 40px; }
+  section { padding: 56px 0; }
+  h2 { font-size: 30px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .lead { color: var(--dim); margin: 0 0 28px; max-width: 760px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--dim); font-size: 15.5px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 24px; }
+  figure { margin: 0; }
+  figcaption { color: var(--dim); font-size: 15px; margin-top: 10px; }
+  figcaption b { color: var(--text); }
+  pre { background: #070a12; border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; overflow-x: auto; font-size: 15px; line-height: 1.55; }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .note { color: var(--dim); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--dim); font-size: 15px; }
+  @media (max-width: 560px) { nav { display: none; } .gallery { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Open <span>Newsroom</span></div>
+    <nav>
+      <a href="#what">What it does</a>
+      <a href="#look">A look around</a>
+      <a href="#start">Quick start</a>
+      <a href="https://github.com/Zaskoda/open-newsroom">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Your own newsroom,<br>with animal reporters.</h1>
+    <p>Open Newsroom watches the world for you and reports back. It reads the feeds you choose, groups them into stories,
+      checks the numbers, and puts it on the air: news editions read by a cast of reporters on a studio set that runs
+      on any screen in your house.</p>
+    <a class="btn primary" href="https://github.com/Zaskoda/open-newsroom">Get it on GitHub</a>
+    <a class="btn ghost" href="#start">Quick start</a>
+    <img class="shot" src="images/studio-long-way-round.jpg" alt="The studio: Wanda Lust, an octopus, presents The Long Way Round with a world map">
+  </div>
+
+  <section id="what">
+    <h2>What it does</h2>
+    <p class="lead">Self-hosted, runs on your machines, and every part can be swapped: the model, the voices, the database, the cast.</p>
+    <div class="grid">
+      <div class="card"><h3>Reads the sources you pick</h3><p>News outlets, Wikipedia, earthquakes, weather, markets, space weather and more. Each source has a role, so a story counts outlets, not reposts.</p></div>
+      <div class="card"><h3>Writes stories, not lists</h3><p>Headlines that tell the same event become one story, with what is known, the places involved and its history. A quake or a market move can start a story by itself.</p></div>
+      <div class="card"><h3>Puts it on the air</h3><p>Editions through the day, written by your language model and read by the cast: desks for the world, your places, markets, science and tech, with maps and data cards.</p></div>
+      <div class="card"><h3>Knows where you are</h3><p>Home and the places you care about get their own weather, warnings, local news and reporters. Nothing is located automatically: you name your places.</p></div>
+      <div class="card"><h3>Watches for trouble</h3><p>Storms, quakes, warnings and spikes near your places, with a guard against alert fatigue. Urgent ones can go to your phone through ntfy.</p></div>
+      <div class="card"><h3>Runs on your machines</h3><p>Any OpenAI-compatible model server (llama.cpp, Ollama, vLLM, LM Studio) or Claude; Kokoro, ElevenLabs or captions only; SQLite, PostgreSQL, MariaDB or MySQL.</p></div>
+    </div>
+  </section>
+
+  <section id="look">
+    <h2>A look around</h2>
+    <p class="lead">Screenshots from a fresh install with the starter pack: no voices, a small local model, a few hours of feeds.</p>
+    <div class="gallery">
+      <figure><img class="shot" src="images/studio-on-the-hour.jpg" alt="On the Hour: Robin Earley, a bison, reads a storm warning with a map"><figcaption><b>On the Hour.</b> A short update every hour, with maps and captions.</figcaption></figure>
+      <figure><img class="shot" src="images/studio-title.jpg" alt="The Long Way Round title card"><figcaption><b>The Long Way Round.</b> A trip around the world's weather, mountains and coasts, leg by leg.</figcaption></figure>
+      <figure><img class="shot" src="images/today.jpg" alt="The Today page: world time, your places, the top stories"><figcaption><b>Today.</b> World time, your places, the air, the ground and the top stories at a glance.</figcaption></figure>
+      <figure><img class="shot" src="images/stories.jpg" alt="The Stories page: a world map of coverage and the most covered stories"><figcaption><b>Stories.</b> Events grouped from every outlet's coverage, most widely covered first.</figcaption></figure>
+      <figure><img class="shot" src="images/cast.jpg" alt="The cast: anchors and desk reporters, each an animal with a voice"><figcaption><b>The cast.</b> Anchors, desks and shifts; every reporter has a face, a story and a voice.</figcaption></figure>
+      <figure><img class="shot" src="images/map.jpg" alt="The map: your places and recent earthquakes"><figcaption><b>The map.</b> Your places, open watches and what the Earth is doing.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>Quick start</h2>
+    <p class="lead">You need Docker and a language model: a local server such as Ollama or llama.cpp, or an API key.</p>
+<pre><code>git clone https://github.com/Zaskoda/open-newsroom.git
+cd open-newsroom
+cp .env.example .env
+docker compose run --rm app php artisan newsroom:install
+docker compose up -d</code></pre>
+    <p class="note"><code>newsroom:install</code> asks for your model server, the voices, the database and your home place by name. Then open
+      <code>http://localhost:8080</code>. Optional parts come as compose profiles: <code>voice</code> (Kokoro on the CPU),
+      <code>local-llm</code> (Ollama), <code>postgres</code>, <code>mariadb</code>.</p>
+    <p class="note">More in the <a href="https://github.com/Zaskoda/open-newsroom#readme">README</a>:
+      <a href="https://github.com/Zaskoda/open-newsroom/blob/main/docs/MODEL-PROVIDERS.md">model providers</a> ·
+      <a href="https://github.com/Zaskoda/open-newsroom/blob/main/docs/SPEECH-PROVIDERS.md">speech providers</a> ·
+      <a href="https://github.com/Zaskoda/open-newsroom/blob/main/docs/ARCHON.md">Archon (optional)</a>.</p>
+  </section>
+
+  <footer>
+    Open Newsroom is MIT licensed, code and art alike. It was written with Claude (Anthropic) under its author's direction,
+    and the cast's faces and studio backgrounds were made with AI too. Early days: expect rough edges.
+    · <a href="https://github.com/Zaskoda/open-newsroom">github.com/Zaskoda/open-newsroom</a>
+  </footer>
+</div>
+</body>
+</html>
