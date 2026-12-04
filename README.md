@@ -6,7 +6,7 @@ with their own voices, on a studio set that runs on any screen in your house.
 
 **[See it on the project page →](https://zaskoda.github.io/open-newsroom/)**
 
-![The studio: Wanda Lust, an octopus, presents The Long Way Round](docs/images/studio-long-way-round.jpg)
+![The studio: Amanda Pandit, a panda, reads the top story: "Open source project makes waves"](docs/images/studio-top-story.jpg)
 
 > Early days. It runs every day at its author's house; this repository is its first public cut. Expect rough edges.
 
@@ -34,12 +34,16 @@ with their own voices, on a studio set that runs on any screen in your house.
 
 | | |
 |---|---|
-| ![On the Hour: a storm warning with a map](docs/images/studio-on-the-hour.jpg) | ![Today: world time, your places, the top stories](docs/images/today.jpg) |
-| **On the Hour**, a short update every hour | **Today**, the world and your places at a glance |
-| ![Stories: coverage map and the most covered stories](docs/images/stories.jpg) | ![The cast: anchors and desk reporters](docs/images/cast.jpg) |
-| **Stories**, grouped from every outlet's coverage | **The cast**, each reporter with a face and a voice |
+| ![Weather: a hundred percent chance of pull requests](docs/images/studio-weather.jpg) | ![Markets: forks outperform spoons](docs/images/studio-markets.jpg) |
+| **The weather**, with the days ahead | **Markets**, Bitcoin first |
+| ![Today: the hour at a glance](docs/images/today.jpg) | ![Stories: grouped from every outlet's coverage](docs/images/stories.jpg) |
+| **Today**, the world and your places at a glance | **Stories**, grouped from every outlet's coverage |
+| ![The cast: anchors, desks and field reporters](docs/images/cast.jpg) | ![Breaking: nothing broken](docs/images/studio-breaking.jpg) |
+| **The cast**, each reporter with a face and a voice | **Field reporters** follow a story, edition after edition |
 
-Screenshots from a fresh install with the starter pack. More on the [project page](https://zaskoda.github.io/open-newsroom/).
+Every headline in these pictures is made up: they come from the demo's *Good News* fixtures
+(`php artisan db:seed --class=ParodySeeder`, and the studio at `/shows/demo/play-parody`). Forks really are outperforming
+spoons, though. More on the [project page](https://zaskoda.github.io/open-newsroom/).
 
 ## Quick start
 

@@ -299,16 +299,41 @@ class Narrator
         return [$mp3, $secs];
     }
 
-    /** Voices the studio has: [{id, accent, name, quality, speakers}] ([] if it is unreachable). */
+    /**
+     * Voices to choose from: [{id, accent, name, quality, speakers}] ([] if nothing answers). The voice studio's list
+     * when one is set (NARRATION_TTS_URL); otherwise the OpenAI-compatible speech server's (Kokoro-FastAPI lists its
+     * voices at /v1/audio/voices), as the cast's `kokoro-…` keys.
+     */
     public static function availableVoices(): array
     {
         return \Illuminate\Support\Facades\Cache::remember('narration_voices', 600, function () {
             try {
-                return Http::timeout(8)->get(rtrim(config('engine.narration.tts_url'), '/').'/api/voices')->throw()->json();
+                if ($studio = config('engine.narration.tts_url')) {
+                    return Http::timeout(8)->get(rtrim($studio, '/').'/api/voices')->throw()->json();
+                }
+                if (in_array('openai', (array) config('newsroom.speech.providers', []), true)) {
+                    return self::kokoroVoices(Http::timeout(8)->withToken((string) config('newsroom.speech.openai.key'))
+                        ->get(rtrim((string) config('newsroom.speech.openai.url'), '/').'/v1/audio/voices')->throw()->json('voices') ?? []);
+                }
             } catch (\Throwable) {
-                return [];
             }
+
+            return [];
         }) ?: [];
+    }
+
+    /** Kokoro-FastAPI's voice list (`af_heart`, …) in the voice studio's shape, grouped by the accent its prefix names. */
+    public static function kokoroVoices(array $list): array
+    {
+        $accents = ['a' => 'American', 'b' => 'British', 'e' => 'Spanish', 'f' => 'French', 'h' => 'Hindi', 'i' => 'Italian', 'j' => 'Japanese', 'p' => 'Portuguese', 'z' => 'Chinese'];
+
+        return collect($list)->map(fn ($v) => is_array($v) ? ($v['id'] ?? $v['name'] ?? null) : $v)->filter(fn ($id) => is_string($id) && preg_match('/^[a-z]{2}_[a-z_]+$/', $id))
+            ->map(function (string $id) use ($accents) {
+                $name = ucwords(str_replace('_', ' ', substr($id, 3)));
+
+                return ['id' => "kokoro-$id", 'accent' => $accents[$id[0]] ?? 'Other', 'name' => $name,
+                    'quality' => 'Kokoro', 'speakers' => [['id' => 0, 'name' => $id[1] === 'm' ? 'male' : 'female']]];
+            })->values()->all();
     }
 
     /** The next voice in the rotation (one voice selected = always that one). */

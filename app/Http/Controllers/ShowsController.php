@@ -146,7 +146,7 @@ class ShowsController extends Controller
 
             return Inertia::render('KioskBroadcast', ['broadcast' => $e, 'pinned' => $e['id'], 'places' => [], 'editions' => [], 'tz' => $tz,
                 'next' => ['name' => $name, 'at' => $at->toIso8601String()], 'narrationSettings' => \App\Services\Narrator::settings(),
-                'hereLat' => null, 'crew' => [], 'show' => self::registry()[$e['show']] ?? null, 'back' => '/shows/demo', 'then' => null, 'thenShow' => null]);
+                'hereLat' => null, 'crew' => self::crew(), 'show' => self::registry()[$e['show']] ?? null, 'back' => '/shows/demo', 'then' => null, 'thenShow' => null]);
         }
 
         return Inertia::render('ShowsDemo', ['type' => $type, 'tz' => $tz, 'next' => ['name' => $name, 'at' => $at->toIso8601String()], 'visuals' => $fx['visuals'],
@@ -202,7 +202,7 @@ class ShowsController extends Controller
                     $w('Forty-one places, twelve with something to say. The headline of the trip: Crystal Mountain, fifteen centimetres of new snow. That was the long way round.', [$route(4)])]],
             ]];
 
-        return ['visuals' => $visuals, 'editions' => ['hourly' => $hourly, 'long-way' => $longWay]];
+        return ['visuals' => $visuals, 'editions' => ['hourly' => $hourly, 'long-way' => $longWay, 'parody' => \App\Support\ParodyEdition::edition()]];
     }
 
     // --- shared with the pages that link here (Location, Story) -----------------------------------------------
