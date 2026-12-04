@@ -1,0 +1,82 @@
+# Open Newsroom: `docker compose up -d` runs the newsroom; http://localhost:8080 (NEWSROOM_PORT).
+# First time: cp .env.example .env (it must exist before the first run, or Docker makes a folder in its place), then
+# `docker compose run --rm app php artisan newsroom:install`, which writes your answers into that same file.
+#
+#   core (always): app (the web app), scheduler (fetches, checks, writes, produces), queue (model work, one job at a
+#                  time), web (nginx)
+#   --profile voice      Kokoro-FastAPI on the CPU, for the cast's voices (NEWSROOM_SPEECH_URL=http://kokoro:8880)
+#   --profile local-llm  Ollama, for a local model (NEWSROOM_LLM_URL=http://ollama:11434; then
+#                        `docker compose exec ollama ollama pull qwen3:8b` and NEWSROOM_LLM_MODEL=qwen3:8b)
+#   --profile postgres   PostgreSQL instead of SQLite (DB_CONNECTION=pgsql, DB_HOST=postgres; newsroom:install sets it)
+#   --profile mariadb    MariaDB instead of SQLite (DB_CONNECTION=mariadb, DB_HOST=mariadb; likewise)
+#   SQLite (the default) needs nothing: a file in the data volume. Any other server: set DB_* in .env.
+x-app: &app
+  image: open-newsroom-app   # built once, by the app service; the scheduler and the queue run the same image
+  restart: unless-stopped
+  environment:
+    NEWSROOM_DATA_DIR: /data   # the SQLite file (when that is the database) and the public files; which database: .env
+  volumes:
+    - data:/data
+    - storage:/var/www/html/storage
+    - ./.env:/var/www/html/.env   # the app reads it itself, so a change applies at the next restart
+
+services:
+  app:
+    <<: *app
+    build: { context: ., dockerfile: docker/Dockerfile, target: app }
+  scheduler:
+    <<: *app
+    pull_policy: never
+    depends_on: [app]
+    command: php artisan schedule:work
+  queue:
+    <<: *app
+    pull_policy: never
+    depends_on: [app]
+    command: php artisan queue:work --queue=llm,default,llm-bulk --sleep=5 --tries=1 --timeout=1800 --max-time=3600
+    stop_grace_period: 60s
+  web:
+    build: { context: ., dockerfile: docker/Dockerfile, target: web }
+    image: open-newsroom-web
+    restart: unless-stopped
+    ports: ["${NEWSROOM_PORT:-8080}:80"]
+    depends_on: [app]
+
+  kokoro:
+    profiles: [voice]
+    image: ghcr.io/remsky/kokoro-fastapi-cpu:latest
+    restart: unless-stopped
+  ollama:
+    profiles: [local-llm]
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes:
+      - ollama:/root/.ollama
+  postgres:
+    profiles: [postgres]
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_DATABASE:-newsroom}
+      POSTGRES_USER: ${DB_USERNAME:-newsroom}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+  mariadb:
+    profiles: [mariadb]
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_DATABASE:-newsroom}
+      MARIADB_USER: ${DB_USERNAME:-newsroom}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - mariadb:/var/lib/mysql
+
+volumes:
+  data:
+  storage:
+  ollama:
+  postgres:
+  mariadb:

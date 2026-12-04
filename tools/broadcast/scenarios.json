@@ -1,0 +1,123 @@
+{
+  "//": "Every picture Fable checked. 'path' is appended to BASE. On-air shots always carry &at= so the player holds still and never waits for sound. Replace BROADCAST and GALLERY with your routes (or set them in the environment).",
+  "gallery": [
+    {
+      "name": "places",
+      "path": "GALLERY?sheet=places",
+      "size": "1800x900",
+      "fullPage": true,
+      "look": "Every place in three editions. Morning has a sunrise sky, midday a blue one, evening is dark with lit windows, lamps or screens."
+    },
+    {
+      "name": "weather",
+      "path": "GALLERY?sheet=weather",
+      "size": "2400x900",
+      "fullPage": true,
+      "look": "Rain, storm, snow, fog and wind on every place. Indoors the weather is only inside the window. The farm's tractor is out under cloud and wind, away otherwise."
+    },
+    {
+      "name": "calendar",
+      "path": "GALLERY?sheet=calendar",
+      "size": "1800x900",
+      "fullPage": true,
+      "look": "Each prop on a day it is up, in the studio. Nothing floats, nothing is cut off at the edge of the screen."
+    }
+  ],
+  "onAir": [
+    {
+      "name": "studio-today",
+      "path": "BROADCAST?line=0&at=0.2",
+      "look": "Anchor in the studio. Props for the edition's own date sit left of her and between her head and the picture."
+    },
+    {
+      "name": "toss",
+      "path": "BROADCAST?line=2&at=0.5",
+      "look": "Anchor and reporter in the studio, the whole room visible: window, shelf, any garland."
+    },
+    {
+      "name": "umbrella",
+      "path": "BROADCAST?line=1&at=0.1&weather=rain",
+      "look": "Rain in the window, a wet umbrella on the stand at the far left, clear of the anchor's head."
+    },
+    {
+      "name": "coffee-and-easter",
+      "path": "BROADCAST?line=0&at=0.2&set=morning&season=spring&date=2026-04-05&events=Easter",
+      "look": "A coffee cup and a bowl of eggs on the ledge, side by side, not overlapping."
+    },
+    {
+      "name": "december-storm",
+      "path": "BROADCAST?line=0&at=0.2&set=morning&season=winter&date=2026-12-14&weather=storm",
+      "look": "Tree, lights, star, coffee and umbrella together: the busiest the studio gets. The umbrella is in front of the tree."
+    },
+    {
+      "name": "christmas-eve",
+      "path": "BROADCAST?line=2&at=0.5&set=evening&season=winter&date=2026-12-24",
+      "look": "Evening studio with the tree and lights; lamps glow softly, with no hard-edged discs of light."
+    },
+    {
+      "name": "telescope",
+      "path": "BROADCAST?line=0&at=0.2&set=evening&season=summer&date=2026-08-12",
+      "look": "A telescope on the ledge beside the anchor. (In a toss she stands in front of it.)"
+    },
+    {
+      "name": "lab",
+      "path": "BROADCAST?line=18&at=0.5",
+      "look": "The science reporter in the lab: shelf of glassware above, chart to the right. The top bar is readable over the wall."
+    },
+    {
+      "name": "tech-room",
+      "path": "BROADCAST?line=18&at=0.5&place=tech&set=evening",
+      "look": "Server rack behind and right of the reporter, screens above the panel's edge."
+    },
+    {
+      "name": "farm",
+      "path": "BROADCAST?line=16&at=0.5&place=farm",
+      "look": "Barn roof, silo and wind pump above and beside the reporter."
+    },
+    {
+      "name": "harbour-rain",
+      "path": "BROADCAST?line=16&at=0.5&place=harbour&weather=rain",
+      "look": "Crane above the reporter, rain falling in front of it."
+    },
+    {
+      "name": "street-evening",
+      "path": "BROADCAST?line=16&at=0.5&place=street&set=evening",
+      "look": "Lit windows and a street lamp; the reporter is not lost against the buildings."
+    },
+    {
+      "name": "heavy-news",
+      "path": "BROADCAST?line=8&at=0.7&date=2026-12-31&set=evening",
+      "look": "A grave story on New Year's Eve: no fireworks, and nothing drifting through the air."
+    },
+    {
+      "name": "world-desk",
+      "path": "BROADCAST?line=8&at=0.7",
+      "look": "A war story from the world desk: clocks above the reporter, the wall map marking nothing. No scene of the event."
+    },
+    {
+      "name": "trading-floor",
+      "path": "BROADCAST?line=6&at=0.5",
+      "look": "The markets reporter in front of the board of bars and arrows; the board carries no numbers that could contradict the panel."
+    },
+    {
+      "name": "court-steps",
+      "path": "BROADCAST?line=13&at=0.6&place=steps",
+      "look": "Pediment and columns above and beside the reporter."
+    },
+    {
+      "name": "plaza-independence",
+      "path": "BROADCAST?line=16&at=0.5&place=plaza&date=2026-09-15&set=evening",
+      "look": "Clock tower lit, bunting across the arcade."
+    },
+    {
+      "name": "coast-storm",
+      "path": "BROADCAST?line=4&at=0.3&place=coast&weather=storm",
+      "look": "Lighthouse lit under a dark sky, rain in front of it, no sailing boat."
+    },
+    {
+      "name": "observatory-evening",
+      "path": "BROADCAST?line=18&at=0.5&place=observatory&set=evening&season=summer",
+      "look": "Dome under the stars with its slit glowing."
+    }
+  ]
+}

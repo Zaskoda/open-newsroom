@@ -1,0 +1,18 @@
+# Never in an image: secrets, data, local builds
+.env
+.env.*
+!.env.example
+.git
+node_modules
+vendor
+storage/app/*
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+database/*.sqlite*
+public/build
+public/hot
+bootstrap/cache/*.php
+recorder
+docs/tour/*.mp4

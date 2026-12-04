@@ -1,0 +1,1130 @@
+{
+    "segments": [
+        {
+            "key": "open",
+            "title": "The morning edition",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Good morning. I'm Avery Eyrie and this is the Test Newsroom morning edition for Wednesday, the eighteenth of November. Next Thursday, November 26, is Thanksgiving in the United States.",
+                    "chyron": "The morning edition",
+                    "visuals": [
+                        {
+                            "type": "opening",
+                            "date": "Wednesday, November 18",
+                            "edition": "morning",
+                            "prepared": "2026-11-18T09:05:00-06:00",
+                            "weekday": "Wednesday",
+                            "day": 18,
+                            "month": "November",
+                            "time": "09:05",
+                            "part": "morning",
+                            "prepared_label": "Prepared Wednesday 18 November, 09:05",
+                            "tz": "America/Regina"
+                        },
+                        {
+                            "type": "calendar",
+                            "items": [
+                                {
+                                    "name": "Thanksgiving",
+                                    "date": "2026-11-26",
+                                    "where": "the United States",
+                                    "note": null
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "warm",
+                    "events": [],
+                    "beats": [
+                        [
+                            0,
+                            "warm"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.806,
+                            "emphasize"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "The headlines. Ceasefire talks resume in Geneva.",
+                    "chyron": "Ceasefire talks resume in Geneva",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Ceasefire talks resume in Geneva",
+                            "image": null,
+                            "countries": [
+                                "Switzerland"
+                            ]
+                        }
+                    ],
+                    "mood": "grave",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Britain calls a general election.",
+                    "chyron": "Britain calls a general election",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Britain calls a general election",
+                            "image": null,
+                            "countries": [
+                                "United Kingdom"
+                            ]
+                        }
+                    ],
+                    "mood": "stern",
+                    "beats": [
+                        [
+                            0,
+                            "stern"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Senate passes the budget bill.",
+                    "chyron": "Senate passes the budget bill",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Senate passes the budget bill",
+                            "image": null,
+                            "countries": [
+                                "United States of America"
+                            ]
+                        }
+                    ],
+                    "mood": "stern",
+                    "beats": [
+                        [
+                            0,
+                            "stern"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Floods displace thousands in southern Brazil.",
+                    "chyron": "Floods displace thousands in southern Brazil",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Floods displace thousands in southern Brazil",
+                            "image": null,
+                            "countries": [
+                                "Brazil"
+                            ]
+                        }
+                    ],
+                    "mood": "grave",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "opening",
+                "date": "Wednesday, November 18",
+                "edition": "morning",
+                "prepared": "2026-11-18T09:05:00-06:00",
+                "weekday": "Wednesday",
+                "day": 18,
+                "month": "November",
+                "time": "09:05",
+                "part": "morning",
+                "prepared_label": "Prepared Wednesday 18 November, 09:05",
+                "tz": "America/Regina"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "First, the weather. Here's Lily Pond.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "weather",
+                    "text": "In Millbrook right now it is 27 degrees, feeling like 30, mostly clear. Today, a high of 32 and a low of 21. Tomorrow, a high of 31 and a low of 20, with a 40 percent chance of rain.",
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.178,
+                            "emphasize"
+                        ],
+                        [
+                            0.487,
+                            "emphasize"
+                        ],
+                        [
+                            0.779,
+                            "emphasize"
+                        ]
+                    ],
+                    "visuals": [
+                        {
+                            "type": "weather",
+                            "place": "Millbrook",
+                            "current": {
+                                "temp": 27,
+                                "feels": 30,
+                                "code": 1,
+                                "humidity": 70,
+                                "wind": 8,
+                                "gust": 12
+                            },
+                            "days": [
+                                {
+                                    "t": 1794981600,
+                                    "max": 32,
+                                    "min": 21,
+                                    "rain": 10,
+                                    "code": 1
+                                },
+                                {
+                                    "t": 1795068000,
+                                    "max": 31,
+                                    "min": 20,
+                                    "rain": 40,
+                                    "code": 2
+                                }
+                            ],
+                            "tz": "America/Regina"
+                        }
+                    ],
+                    "chyron": "Weather",
+                    "tags": [],
+                    "topics": [
+                        "weather"
+                    ]
+                },
+                {
+                    "speaker": "weather",
+                    "text": "Around the planet now. In the Pacific, a weak El Niño, with the index at plus 0.6. On the Mesoamerican reef, coral heat stress is at watch. Carbon dioxide at Mauna Loa is 427.1 parts per million, up 2.4 in a year. Arctic sea ice covers 9.80 million square kilometres, 0.90 below the normal for the date.",
+                    "chyron": "Earth and systems",
+                    "visuals": [
+                        {
+                            "type": "vitals",
+                            "enso": {
+                                "oni": 0.6,
+                                "state": "weak El Niño",
+                                "season": "SON 2026"
+                            },
+                            "coral": {
+                                "reef": "the Mesoamerican reef",
+                                "level": 1,
+                                "alert": "Watch",
+                                "dhw": 1.2
+                            },
+                            "co2": {
+                                "ppm": 427.1,
+                                "change": 2.4
+                            },
+                            "ice": {
+                                "mkm2": 9.8,
+                                "anomaly": -0.9
+                            }
+                        }
+                    ],
+                    "mood": "curious",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.165,
+                            "emphasize"
+                        ],
+                        [
+                            0.572,
+                            "emphasize"
+                        ],
+                        [
+                            0.838,
+                            "emphasize"
+                        ]
+                    ],
+                    "topics": [
+                        "climate"
+                    ]
+                }
+            ],
+            "key": "weather",
+            "title": "Weather",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Lily. And above the weather, space weather, with Luna Ringtail.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "space",
+                    "text": "On the Sun: 112 sunspots and a solar flux of 151; flares are at C level. Earth's magnetic field is quiet, with a Kp index of 2.",
+                    "chyron": "The Sun and the magnetic field",
+                    "visuals": [
+                        {
+                            "type": "tiles",
+                            "heading": "Space weather now",
+                            "tiles": [
+                                {
+                                    "label": "Sunspots",
+                                    "value": "112",
+                                    "unit": "",
+                                    "note": ""
+                                },
+                                {
+                                    "label": "Solar flux",
+                                    "value": "151",
+                                    "unit": "sfu",
+                                    "note": ""
+                                },
+                                {
+                                    "label": "X-ray flares",
+                                    "value": "C1.2",
+                                    "unit": "",
+                                    "note": "quiet",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Kp index",
+                                    "value": "2",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "curious",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.259,
+                            "emphasize"
+                        ],
+                        [
+                            0.766,
+                            "emphasize"
+                        ]
+                    ],
+                    "topics": [
+                        "space"
+                    ]
+                },
+                {
+                    "speaker": "space",
+                    "text": "One rocket launch this week: SpaceX's Falcon 9 Block 5 with Starlink Group 10-5, on Friday at nine oh five in the morning our time, from Cape Canaveral SFS.",
+                    "chyron": "Rocket launches",
+                    "visuals": [
+                        {
+                            "type": "list",
+                            "heading": "Rocket launches · the next 7 days",
+                            "items": [
+                                "Fri 20 Nov, 09:05 · Falcon 9 Block 5: Starlink Group 10-5 — SpaceX"
+                            ]
+                        },
+                        {
+                            "type": "map",
+                            "countries": [],
+                            "places": [
+                                "Cape Canaveral SFS"
+                            ],
+                            "title": "Rocket launches",
+                            "pins": [
+                                {
+                                    "name": "Cape Canaveral SFS",
+                                    "lat": 28.5,
+                                    "lon": -80.6
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "excited",
+                    "topics": [
+                        "space"
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "excited"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.45,
+                            "emphasize"
+                        ]
+                    ]
+                }
+            ],
+            "key": "space",
+            "title": "Space weather",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Luna. Wally Street has the markets.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "business",
+                    "text": "Bitcoin is at 91,000 dollars, down 1.2 percent today. The crypto fear and greed index has moved from fear to extreme fear, at 18. Fees on the Bitcoin network are unusually high, at 48 satoshis per virtual byte for the next block. The S&P 500 is edging up 0.4 and the Nasdaq is rallying 1.3 percent so far. Mexico's IPC is up 0.5 percent so far. Oil is soaring 2.1 and gold is down 0.6 percent. The peso trades at 18.20 to the dollar.",
+                    "mood": "concerned",
+                    "beats": [
+                        [
+                            0,
+                            "concerned"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.056,
+                            "emphasize"
+                        ],
+                        [
+                            0.204,
+                            "emphasize"
+                        ],
+                        [
+                            0.404,
+                            "emphasize"
+                        ],
+                        [
+                            0.61,
+                            "emphasize"
+                        ],
+                        [
+                            0.747,
+                            "emphasize"
+                        ],
+                        [
+                            0.848,
+                            "emphasize"
+                        ],
+                        [
+                            0.95,
+                            "emphasize"
+                        ]
+                    ],
+                    "visuals": [
+                        {
+                            "type": "markets",
+                            "quotes": [
+                                {
+                                    "symbol": "BTC-USD",
+                                    "name": "Bitcoin",
+                                    "price": 91000,
+                                    "change_pct": -1.2,
+                                    "notes": [
+                                        "Fear & greed 18 · extreme fear",
+                                        "Fees 48 sat/vB · high"
+                                    ]
+                                },
+                                {
+                                    "symbol": "^GSPC",
+                                    "name": "S&P 500",
+                                    "price": 7000,
+                                    "change_pct": 0.4
+                                },
+                                {
+                                    "symbol": "^IXIC",
+                                    "name": "Nasdaq",
+                                    "price": 24000,
+                                    "change_pct": 1.3
+                                },
+                                {
+                                    "symbol": "CL=F",
+                                    "name": "Oil (WTI)",
+                                    "price": 70,
+                                    "change_pct": 2.1
+                                },
+                                {
+                                    "symbol": "GC=F",
+                                    "name": "Gold",
+                                    "price": 3650,
+                                    "change_pct": -0.6
+                                }
+                            ]
+                        }
+                    ],
+                    "chyron": "Markets",
+                    "topics": [
+                        "markets"
+                    ]
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Wally. And an update on a story we're following: here's Buff Lowell with Mexico central bank cuts its rate again.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "field:buff",
+                    "text": "Report on Mexico central bank cuts its rate again. Second sentence.",
+                    "chyron": "Mexico central bank cuts its rate again",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "Mexico"
+                            ],
+                            "places": [],
+                            "title": "Mexico central bank cuts its rate again",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "level",
+                    "tags": [
+                        "field"
+                    ],
+                    "story_id": 10,
+                    "topics": [
+                        "economy"
+                    ],
+                    "kicker": "Following · day 2 · update 2",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "key": "markets",
+            "title": "Markets",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-world",
+            "title": "World desk",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Buff. To the world news now. Here's Penelope Waddell.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "world",
+                    "text": "Report on Ceasefire talks resume in Geneva. Second sentence.",
+                    "chyron": "Ceasefire talks resume in Geneva",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "Switzerland"
+                            ],
+                            "places": [
+                                "Geneva"
+                            ],
+                            "title": "Ceasefire talks resume in Geneva",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "grave",
+                    "tags": [],
+                    "story_id": 1,
+                    "topics": [
+                        "conflict"
+                    ],
+                    "kicker": "Geneva",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-politics",
+            "title": "Politics",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Penelope. In politics, here's Geneva Conway.",
+                    "visuals": [
+                        {
+                            "type": "rundown",
+                            "heading": "Politics",
+                            "items": [
+                                "Britain calls a general election",
+                                "Senate passes the budget bill"
+                            ],
+                            "at": 0
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "politics_world",
+                    "text": "Report on Britain calls a general election. Second sentence.",
+                    "chyron": "Britain calls a general election",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "United Kingdom"
+                            ],
+                            "places": [],
+                            "title": "Britain calls a general election",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "stern",
+                    "tags": [],
+                    "story_id": 2,
+                    "topics": [
+                        "politics"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "stern"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Geneva. And in Washington, Phil A. Buster.",
+                    "visuals": [
+                        {
+                            "type": "rundown",
+                            "heading": "Politics",
+                            "items": [
+                                "Britain calls a general election",
+                                "Senate passes the budget bill"
+                            ],
+                            "at": 1
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "politics_us",
+                    "text": "Report on Senate passes the budget bill. Second sentence.",
+                    "chyron": "Senate passes the budget bill",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "United States of America"
+                            ],
+                            "places": [],
+                            "title": "Senate passes the budget bill",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "stern",
+                    "tags": [],
+                    "story_id": 3,
+                    "topics": [
+                        "politics"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "stern"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "rundown",
+                "heading": "Politics",
+                "items": [
+                    "Britain calls a general election",
+                    "Senate passes the budget bill"
+                ],
+                "at": 0
+            }
+        },
+        {
+            "key": "desk-americas",
+            "title": "Americas desk",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Phil. Now the Americas, and news closer to home, with Dolly Lama.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "americas",
+                    "text": "Report on Floods displace thousands in southern Brazil. Second sentence.",
+                    "chyron": "Floods displace thousands in southern Brazil",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "Brazil"
+                            ],
+                            "places": [],
+                            "title": "Floods displace thousands in southern Brazil",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "grave",
+                    "tags": [],
+                    "story_id": 4,
+                    "topics": [
+                        "disaster"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-science",
+            "title": "Science & health",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Dolly. In science and health. An update on a story we're following: here's Jag Wire with SpaceX launches more Starlink satellites.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ],
+                        [
+                            0.187,
+                            "excited"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "field:jag",
+                    "text": "Report on SpaceX launches more Starlink satellites. Second sentence.",
+                    "chyron": "SpaceX launches more Starlink satellites",
+                    "visuals": [
+                        {
+                            "type": "title",
+                            "title": "SpaceX launches more Starlink satellites",
+                            "places": []
+                        }
+                    ],
+                    "mood": "excited",
+                    "tags": [
+                        "field"
+                    ],
+                    "story_id": 9,
+                    "topics": [
+                        "science"
+                    ],
+                    "kicker": "Following · day 2 · update 2",
+                    "beats": [
+                        [
+                            0,
+                            "excited"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-cyber",
+            "title": "Cyber report",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Jag. Now the cyber report, with Penny Golin.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "cyber",
+                    "text": "One service's status page logged a problem in the past day: GitHub.",
+                    "chyron": "The day online",
+                    "visuals": [
+                        {
+                            "type": "tiles",
+                            "heading": "Online · the past day",
+                            "tiles": [
+                                {
+                                    "label": "Service outages",
+                                    "value": "1",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Internet disruptions",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Ransomware claims",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Data breaches · 7 days",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Exploited flaws · 7 days",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                }
+                            ]
+                        },
+                        {
+                            "type": "list",
+                            "heading": "Notable",
+                            "items": [
+                                "Outage: GitHub: Degraded performance for Actions"
+                            ]
+                        }
+                    ],
+                    "topics": [
+                        "technology"
+                    ],
+                    "kicker": "Cyber report · the past day",
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "still",
+            "title": "Still following",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Penny. Before we go, the stories we are still following, with no new updates. Old strike at the port ends. Old strike at the port ends, officials said. Nothing new since this morning.",
+                    "chyron": "Still following",
+                    "visuals": [
+                        {
+                            "type": "list",
+                            "heading": "Still following · no new updates",
+                            "items": [
+                                "Old strike at the port ends"
+                            ]
+                        }
+                    ],
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "list",
+                "heading": "Still following · no new updates",
+                "items": [
+                    "Old strike at the port ends"
+                ]
+            }
+        },
+        {
+            "key": "close",
+            "title": "Until next time",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "That's the Test Newsroom morning edition. The evening edition is at five forty-five. I'm Avery Eyrie. Thank you for watching.",
+                    "chyron": "Until next time",
+                    "visuals": [
+                        {
+                            "type": "close",
+                            "next": "2026-11-18T17:45:00-06:00",
+                            "next_name": "evening"
+                        }
+                    ],
+                    "mood": "warm",
+                    "gestures": [
+                        [
+                            0.8,
+                            "signOff"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "warm"
+                        ]
+                    ]
+                }
+            ],
+            "visual": {
+                "type": "close",
+                "next": "2026-11-18T17:45:00-06:00",
+                "next_name": "evening"
+            }
+        }
+    ],
+    "prompts": [
+        {
+            "task": "broadcast.write",
+            "system": "You write an UPDATE on a story a TV news programme has been following, to be READ ALOUD by the reporter who has covered it. Compare the facts now with what viewers were ALREADY TOLD. Return has_update (false if nothing material is new: repeated coverage is not news), headline (one short sentence for the anchor, starting \"An update on\"), and report: one sentence of the story so far for anyone who missed it, then what is new since last time said as a change (\"since this morning…\"), then what happens next or what we are watching for. 4 to 6 short spoken sentences. If an earlier fact was wrong or revised, say so plainly. Use only the facts given; keep names and numbers exact; never name Upstract. When the facts come from more than one outlet, draw on at least two of them. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: SpaceX launches more Starlink satellites\nALREADY TOLD ON AIR:\n- [evening, 2026-11-18T07:05:00+00:00] SpaceX launches more Starlink satellites, earlier.\n\nWHAT WE KNOW NOW:\n- SpaceX launches more Starlink satellites, officials said.\n- A second fact about it."
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write an UPDATE on a story a TV news programme has been following, to be READ ALOUD by the reporter who has covered it. Compare the facts now with what viewers were ALREADY TOLD. Return has_update (false if nothing material is new: repeated coverage is not news), headline (one short sentence for the anchor, starting \"An update on\"), and report: one sentence of the story so far for anyone who missed it, then what is new since last time said as a change (\"since this morning…\"), then what happens next or what we are watching for. 4 to 6 short spoken sentences. If an earlier fact was wrong or revised, say so plainly. Use only the facts given; keep names and numbers exact; never name Upstract. When the facts come from more than one outlet, draw on at least two of them. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Mexico central bank cuts its rate again\nALREADY TOLD ON AIR:\n- [evening, 2026-11-18T07:05:00+00:00] Mexico central bank cuts its rate again, earlier.\n\nWHAT WE KNOW NOW:\n- Mexico central bank cuts its rate again, officials said.\n- A second fact about it."
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Ceasefire talks resume in Geneva\nWHAT WE KNOW:\n- Ceasefire talks resume in Geneva, officials said.\n- A second fact about it.\nHEADLINES:\n- Ceasefire talks resume in Geneva (bbc_world) [bbc_world]\n- Ceasefire talks resume in Geneva (aljazeera) [aljazeera]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Britain calls a general election\nWHAT WE KNOW:\n- Britain calls a general election, officials said.\n- A second fact about it.\nHEADLINES:\n- Britain calls a general election (bbc_world) [bbc_world]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Senate passes the budget bill\nWHAT WE KNOW:\n- Senate passes the budget bill, officials said.\n- A second fact about it.\nHEADLINES:\n- Senate passes the budget bill (npr_news) [npr_news]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Floods displace thousands in southern Brazil\nWHAT WE KNOW:\n- Floods displace thousands in southern Brazil, officials said.\n- A second fact about it.\nHEADLINES:\n- Floods displace thousands in southern Brazil (reuters_world) [reuters_world]"
+        }
+    ]
+}

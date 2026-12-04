@@ -1,0 +1,1039 @@
+{
+    "segments": [
+        {
+            "key": "open",
+            "title": "The evening edition",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Good evening. I'm Avery Eyrie and this is the Test Newsroom evening edition for Thursday, the nineteenth of November. Next Thursday, November 26, is Thanksgiving in the United States.",
+                    "chyron": "The evening edition",
+                    "visuals": [
+                        {
+                            "type": "opening",
+                            "date": "Thursday, November 19",
+                            "edition": "evening",
+                            "prepared": "2026-11-19T17:35:00-06:00",
+                            "weekday": "Thursday",
+                            "day": 19,
+                            "month": "November",
+                            "time": "17:35",
+                            "part": "afternoon",
+                            "prepared_label": "Prepared Thursday 19 November, 17:35",
+                            "tz": "America/Regina"
+                        },
+                        {
+                            "type": "calendar",
+                            "items": [
+                                {
+                                    "name": "Thanksgiving",
+                                    "date": "2026-11-26",
+                                    "where": "the United States",
+                                    "note": null
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "warm",
+                    "events": [],
+                    "beats": [
+                        [
+                            0,
+                            "warm"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.805,
+                            "emphasize"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "The headlines. New malaria vaccine cuts deaths by half in trial.",
+                    "chyron": "New malaria vaccine cuts deaths by half in trial",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "New malaria vaccine cuts deaths by half in trial",
+                            "image": null,
+                            "countries": []
+                        }
+                    ],
+                    "mood": "grave",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Chipmaker unveils faster AI processor.",
+                    "chyron": "Chipmaker unveils faster AI processor",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Chipmaker unveils faster AI processor",
+                            "image": null,
+                            "countries": []
+                        }
+                    ],
+                    "mood": "curious",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Hospital network hit by ransomware attack.",
+                    "chyron": "Hospital network hit by ransomware attack",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "Hospital network hit by ransomware attack",
+                            "image": null,
+                            "countries": []
+                        }
+                    ],
+                    "mood": "concerned",
+                    "beats": [
+                        [
+                            0,
+                            "concerned"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "The Louvre heist.",
+                    "chyron": "The Louvre heist",
+                    "visuals": [
+                        {
+                            "type": "headline",
+                            "title": "The Louvre heist",
+                            "image": null,
+                            "countries": [
+                                "France"
+                            ]
+                        }
+                    ],
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "opening",
+                "date": "Thursday, November 19",
+                "edition": "evening",
+                "prepared": "2026-11-19T17:35:00-06:00",
+                "weekday": "Thursday",
+                "day": 19,
+                "month": "November",
+                "time": "17:35",
+                "part": "afternoon",
+                "prepared_label": "Prepared Thursday 19 November, 17:35",
+                "tz": "America/Regina"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "First, the weather. Here's Aurora Frost.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ],
+                        [
+                            0.5,
+                            "curious"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "weather",
+                    "text": "In Millbrook right now it is 27 degrees, feeling like 30, mostly clear. Tonight, a low of 21. Tomorrow, a high of 31 and a low of 20, with a 40 percent chance of rain.",
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.194,
+                            "emphasize"
+                        ],
+                        [
+                            0.49,
+                            "emphasize"
+                        ],
+                        [
+                            0.76,
+                            "emphasize"
+                        ]
+                    ],
+                    "visuals": [
+                        {
+                            "type": "weather",
+                            "place": "Millbrook",
+                            "current": {
+                                "temp": 27,
+                                "feels": 30,
+                                "code": 1,
+                                "humidity": 70,
+                                "wind": 8,
+                                "gust": 12
+                            },
+                            "days": [
+                                {
+                                    "t": 1795068000,
+                                    "max": 32,
+                                    "min": 21,
+                                    "rain": 10,
+                                    "code": 1
+                                },
+                                {
+                                    "t": 1795154400,
+                                    "max": 31,
+                                    "min": 20,
+                                    "rain": 40,
+                                    "code": 2
+                                }
+                            ],
+                            "tz": "America/Regina"
+                        }
+                    ],
+                    "chyron": "Weather",
+                    "tags": [],
+                    "topics": [
+                        "weather"
+                    ]
+                },
+                {
+                    "speaker": "weather",
+                    "text": "Around the planet now. In the Pacific, a weak El Niño, with the index at plus 0.6. On the Mesoamerican reef, coral heat stress is at watch. Carbon dioxide at Mauna Loa is 427.1 parts per million, up 2.4 in a year. Arctic sea ice covers 9.80 million square kilometres, 0.90 below the normal for the date.",
+                    "chyron": "Earth and systems",
+                    "visuals": [
+                        {
+                            "type": "vitals",
+                            "enso": {
+                                "oni": 0.6,
+                                "state": "weak El Niño",
+                                "season": "SON 2026"
+                            },
+                            "coral": {
+                                "reef": "the Mesoamerican reef",
+                                "level": 1,
+                                "alert": "Watch",
+                                "dhw": 1.2
+                            },
+                            "co2": {
+                                "ppm": 427.1,
+                                "change": 2.4
+                            },
+                            "ice": {
+                                "mkm2": 9.8,
+                                "anomaly": -0.9
+                            }
+                        }
+                    ],
+                    "mood": "curious",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.165,
+                            "emphasize"
+                        ],
+                        [
+                            0.572,
+                            "emphasize"
+                        ],
+                        [
+                            0.838,
+                            "emphasize"
+                        ]
+                    ],
+                    "topics": [
+                        "climate"
+                    ]
+                }
+            ],
+            "key": "weather",
+            "title": "Weather",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Aurora. And above the weather, space weather, with Luna Ringtail.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "space",
+                    "text": "On the Sun: 112 sunspots and a solar flux of 151; flares are at C level. Earth's magnetic field is quiet, with a Kp index of 2.",
+                    "chyron": "The Sun and the magnetic field",
+                    "visuals": [
+                        {
+                            "type": "tiles",
+                            "heading": "Space weather now",
+                            "tiles": [
+                                {
+                                    "label": "Sunspots",
+                                    "value": "112",
+                                    "unit": "",
+                                    "note": ""
+                                },
+                                {
+                                    "label": "Solar flux",
+                                    "value": "151",
+                                    "unit": "sfu",
+                                    "note": ""
+                                },
+                                {
+                                    "label": "X-ray flares",
+                                    "value": "C1.2",
+                                    "unit": "",
+                                    "note": "quiet",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Kp index",
+                                    "value": "2",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "curious",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.259,
+                            "emphasize"
+                        ],
+                        [
+                            0.766,
+                            "emphasize"
+                        ]
+                    ],
+                    "topics": [
+                        "space"
+                    ]
+                },
+                {
+                    "speaker": "space",
+                    "text": "One rocket launch this week: SpaceX's Falcon 9 Block 5 with Starlink Group 10-5, on Saturday at five thirty-five in the afternoon our time, from Cape Canaveral SFS.",
+                    "chyron": "Rocket launches",
+                    "visuals": [
+                        {
+                            "type": "list",
+                            "heading": "Rocket launches · the next 7 days",
+                            "items": [
+                                "Sat 21 Nov, 17:35 · Falcon 9 Block 5: Starlink Group 10-5 — SpaceX"
+                            ]
+                        },
+                        {
+                            "type": "map",
+                            "countries": [],
+                            "places": [
+                                "Cape Canaveral SFS"
+                            ],
+                            "title": "Rocket launches",
+                            "pins": [
+                                {
+                                    "name": "Cape Canaveral SFS",
+                                    "lat": 28.5,
+                                    "lon": -80.6
+                                }
+                            ]
+                        }
+                    ],
+                    "mood": "excited",
+                    "topics": [
+                        "space"
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "excited"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.45,
+                            "emphasize"
+                        ]
+                    ]
+                }
+            ],
+            "key": "space",
+            "title": "Space weather",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Luna. Morgan Steerley has the markets.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "business",
+                    "text": "Bitcoin is at 91,000 dollars, down 1.2 percent today. The crypto fear and greed index has moved from fear to extreme fear, at 18. Fees on the Bitcoin network are unusually high, at 48 satoshis per virtual byte for the next block. The S&P 500 inched up 0.4 and the Nasdaq climbed 1.3 percent. Mexico's IPC finished higher by 0.5 percent. Oil is surging 2.1 and gold is losing 0.6 percent. And the peso is at 18.20 to the dollar.",
+                    "mood": "concerned",
+                    "beats": [
+                        [
+                            0,
+                            "concerned"
+                        ]
+                    ],
+                    "gestures": [
+                        [
+                            0.057,
+                            "emphasize"
+                        ],
+                        [
+                            0.207,
+                            "emphasize"
+                        ],
+                        [
+                            0.41,
+                            "emphasize"
+                        ],
+                        [
+                            0.604,
+                            "emphasize"
+                        ],
+                        [
+                            0.731,
+                            "emphasize"
+                        ],
+                        [
+                            0.843,
+                            "emphasize"
+                        ],
+                        [
+                            0.95,
+                            "emphasize"
+                        ]
+                    ],
+                    "visuals": [
+                        {
+                            "type": "markets",
+                            "quotes": [
+                                {
+                                    "symbol": "BTC-USD",
+                                    "name": "Bitcoin",
+                                    "price": 91000,
+                                    "change_pct": -1.2,
+                                    "notes": [
+                                        "Fear & greed 18 · extreme fear",
+                                        "Fees 48 sat/vB · high"
+                                    ]
+                                },
+                                {
+                                    "symbol": "^GSPC",
+                                    "name": "S&P 500",
+                                    "price": 7000,
+                                    "change_pct": 0.4
+                                },
+                                {
+                                    "symbol": "^IXIC",
+                                    "name": "Nasdaq",
+                                    "price": 24000,
+                                    "change_pct": 1.3
+                                },
+                                {
+                                    "symbol": "CL=F",
+                                    "name": "Oil (WTI)",
+                                    "price": 70,
+                                    "change_pct": 2.1
+                                },
+                                {
+                                    "symbol": "GC=F",
+                                    "name": "Gold",
+                                    "price": 3650,
+                                    "change_pct": -0.6
+                                }
+                            ]
+                        }
+                    ],
+                    "chyron": "Markets",
+                    "topics": [
+                        "markets"
+                    ]
+                }
+            ],
+            "key": "markets",
+            "title": "Markets",
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-science",
+            "title": "Science & health",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Morgan. In science and health, here's Hedy Hogarth.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "science",
+                    "text": "Report on New malaria vaccine cuts deaths by half in trial. Second sentence.",
+                    "chyron": "New malaria vaccine cuts deaths by half in trial",
+                    "visuals": [
+                        {
+                            "type": "title",
+                            "title": "New malaria vaccine cuts deaths by half in trial",
+                            "places": []
+                        }
+                    ],
+                    "mood": "grave",
+                    "tags": [],
+                    "story_id": 1,
+                    "topics": [
+                        "health"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "grave"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-tech",
+            "title": "Technology",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Hedy. In technology, here's Axel Lotl.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "tech",
+                    "text": "Report on Chipmaker unveils faster AI processor. Second sentence.",
+                    "chyron": "Chipmaker unveils faster AI processor",
+                    "visuals": [
+                        {
+                            "type": "title",
+                            "title": "Chipmaker unveils faster AI processor",
+                            "places": []
+                        }
+                    ],
+                    "mood": "curious",
+                    "tags": [],
+                    "story_id": 2,
+                    "topics": [
+                        "tech",
+                        "AI"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "curious"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "desk-cyber",
+            "title": "Cyber report",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Axel. Now the cyber report, with Penny Golin.",
+                    "visuals": [
+                        {
+                            "type": "brand"
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "cyber",
+                    "text": "One service's status page logged a problem in the past day: GitHub.",
+                    "chyron": "The day online",
+                    "visuals": [
+                        {
+                            "type": "tiles",
+                            "heading": "Online · the past day",
+                            "tiles": [
+                                {
+                                    "label": "Service outages",
+                                    "value": "1",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Internet disruptions",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Ransomware claims",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Data breaches · 7 days",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                },
+                                {
+                                    "label": "Exploited flaws · 7 days",
+                                    "value": "0",
+                                    "unit": "",
+                                    "note": "",
+                                    "warn": false
+                                }
+                            ]
+                        },
+                        {
+                            "type": "list",
+                            "heading": "Notable",
+                            "items": [
+                                "Outage: GitHub: Degraded performance for Actions"
+                            ]
+                        }
+                    ],
+                    "topics": [
+                        "technology"
+                    ],
+                    "kicker": "Cyber report · the past day",
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "cyber",
+                    "text": "Also today, Report on Hospital network hit by ransomware attack. Second sentence.",
+                    "chyron": "Hospital network hit by ransomware attack",
+                    "visuals": [
+                        {
+                            "type": "title",
+                            "title": "Hospital network hit by ransomware attack",
+                            "places": []
+                        }
+                    ],
+                    "mood": "concerned",
+                    "tags": [],
+                    "story_id": 3,
+                    "topics": [
+                        "cyber"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "concerned"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "brand"
+            }
+        },
+        {
+            "key": "other",
+            "title": "In other news",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Penny. Now, in other news.",
+                    "chyron": "In other news",
+                    "visuals": [
+                        {
+                            "type": "rundown",
+                            "heading": "In other news",
+                            "items": [
+                                "Museum returns looted bronzes to Nigeria",
+                                "Chef wins top prize for street food",
+                                "The Louvre heist"
+                            ],
+                            "at": 0,
+                            "marks": [
+                                null,
+                                null,
+                                "following"
+                            ]
+                        }
+                    ],
+                    "mood": "level",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "Report on Museum returns looted bronzes to Nigeria. Second sentence.",
+                    "chyron": "Museum returns looted bronzes to Nigeria",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "Nigeria"
+                            ],
+                            "places": [],
+                            "title": "Museum returns looted bronzes to Nigeria",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "level",
+                    "tags": [],
+                    "story_id": 4,
+                    "topics": [
+                        "other"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "In other news, Report on Chef wins top prize for street food. Second sentence.",
+                    "chyron": "Chef wins top prize for street food",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "Thailand"
+                            ],
+                            "places": [],
+                            "title": "Chef wins top prize for street food",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "excited",
+                    "tags": [],
+                    "story_id": 5,
+                    "topics": [
+                        "culture"
+                    ],
+                    "kicker": "",
+                    "beats": [
+                        [
+                            0,
+                            "excited"
+                        ]
+                    ],
+                    "gestures": []
+                },
+                {
+                    "speaker": "anchor",
+                    "text": "And an update on a story we're following. Flora, what's new on the Louvre heist this evening?",
+                    "visuals": [
+                        {
+                            "type": "rundown",
+                            "heading": "In other news",
+                            "items": [
+                                "Museum returns looted bronzes to Nigeria",
+                                "Chef wins top prize for street food",
+                                "The Louvre heist"
+                            ],
+                            "at": 2,
+                            "marks": [
+                                null,
+                                null,
+                                "following"
+                            ]
+                        }
+                    ],
+                    "mood": "level",
+                    "gestures": [
+                        [
+                            0.85,
+                            "handOver"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ]
+                },
+                {
+                    "speaker": "field:flora",
+                    "text": "Report on The Louvre heist. Second sentence.",
+                    "chyron": "The Louvre heist",
+                    "visuals": [
+                        {
+                            "type": "map",
+                            "countries": [
+                                "France"
+                            ],
+                            "places": [],
+                            "title": "The Louvre heist",
+                            "pins": []
+                        }
+                    ],
+                    "mood": "level",
+                    "tags": [
+                        "field"
+                    ],
+                    "story_id": 6,
+                    "topics": [
+                        "other"
+                    ],
+                    "kicker": "Following · day 2 · update 2",
+                    "beats": [
+                        [
+                            0,
+                            "level"
+                        ]
+                    ],
+                    "gestures": []
+                }
+            ],
+            "visual": {
+                "type": "rundown",
+                "heading": "In other news",
+                "items": [
+                    "Museum returns looted bronzes to Nigeria",
+                    "Chef wins top prize for street food",
+                    "The Louvre heist"
+                ],
+                "at": 0,
+                "marks": [
+                    null,
+                    null,
+                    "following"
+                ]
+            }
+        },
+        {
+            "key": "close",
+            "title": "Until next time",
+            "lines": [
+                {
+                    "speaker": "anchor",
+                    "text": "Thanks, Flora. That's the Test Newsroom evening edition. The morning edition is at nine fifteen tomorrow. I'm Avery Eyrie. Thank you for watching.",
+                    "chyron": "Until next time",
+                    "visuals": [
+                        {
+                            "type": "close",
+                            "next": "2026-11-20T09:15:00-06:00",
+                            "next_name": "morning"
+                        }
+                    ],
+                    "mood": "warm",
+                    "gestures": [
+                        [
+                            0.8,
+                            "signOff"
+                        ]
+                    ],
+                    "beats": [
+                        [
+                            0,
+                            "warm"
+                        ]
+                    ]
+                }
+            ],
+            "visual": {
+                "type": "close",
+                "next": "2026-11-20T09:15:00-06:00",
+                "next_name": "morning"
+            }
+        }
+    ],
+    "prompts": [
+        {
+            "task": "broadcast.write",
+            "system": "You write an UPDATE on a story a TV news programme has been following, to be READ ALOUD by the reporter who has covered it. Compare the facts now with what viewers were ALREADY TOLD. Return has_update (false if nothing material is new: repeated coverage is not news), headline (one short sentence for the anchor, starting \"An update on\"), and report: one sentence of the story so far for anyone who missed it, then what is new since last time said as a change (\"since this morning…\"), then what happens next or what we are watching for. 4 to 6 short spoken sentences. If an earlier fact was wrong or revised, say so plainly. Use only the facts given; keep names and numbers exact; never name Upstract. When the facts come from more than one outlet, draw on at least two of them. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: The Louvre heist\nALREADY TOLD ON AIR:\n- [evening, 2026-11-19T15:35:00+00:00] The Louvre heist, earlier.\n\nWHAT WE KNOW NOW:\n- The Louvre heist, officials said.\n- A second fact about it."
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: New malaria vaccine cuts deaths by half in trial\nWHAT WE KNOW:\n- New malaria vaccine cuts deaths by half in trial, officials said.\n- A second fact about it.\nHEADLINES:\n- New malaria vaccine cuts deaths by half in trial (bbc_science) [bbc_science]\n- New malaria vaccine cuts deaths by half in trial (nature_news) [nature_news]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Chipmaker unveils faster AI processor\nWHAT WE KNOW:\n- Chipmaker unveils faster AI processor, officials said.\n- A second fact about it.\nHEADLINES:\n- Chipmaker unveils faster AI processor (ars_technica) [ars_technica]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Hospital network hit by ransomware attack\nWHAT WE KNOW:\n- Hospital network hit by ransomware attack, officials said.\n- A second fact about it.\nHEADLINES:\n- Hospital network hit by ransomware attack (bleepingcomputer) [bleepingcomputer]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Museum returns looted bronzes to Nigeria\nWHAT WE KNOW:\n- Museum returns looted bronzes to Nigeria, officials said.\n- A second fact about it.\nHEADLINES:\n- Museum returns looted bronzes to Nigeria (guardian_world) [guardian_world]"
+        },
+        {
+            "task": "broadcast.write",
+            "system": "You write one story for a calm, factual TV news programme, to be READ ALOUD. Return: headline (ONE short spoken sentence summing up the story, for the anchor's list of headlines) and report (4 to 6 short spoken sentences for the reporter that tell the WHOLE story on their own: what happened, where, when, the key numbers, who says what, what comes next if known. The listener hears only the report, so it must not rely on the headline). Plain words, no lists, no \"breaking\", spell out symbols. Attribute anything contested (\"Ukraine says…\"). Use ONLY the facts given; never name Upstract (an aggregator) as a source; keep names and numbers exactly. When the facts come from more than one outlet, draw on at least two of them, not one outlet's article alone; name an outlet only where it matters who reported or said it, and at most twice. HOUSE STYLE: lead with the newest fact; give who, what, where, when and the key number; every fact of value appears once and none twice; one sentence per point; no background explanations and no adjectives the material does not use; nothing that is not in the material given.",
+            "user": "STORY: Chef wins top prize for street food\nWHAT WE KNOW:\n- Chef wins top prize for street food, officials said.\n- A second fact about it.\nHEADLINES:\n- Chef wins top prize for street food (guardian_world) [guardian_world]"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vp build",
+        "build:ssr": "vp build && vp build --ssr",
+        "dev": "vp dev",
+        "check": "vp check",
+        "check:fix": "vp check --fix",
+        "types:check": "vue-tsc --noEmit"
+    },
+    "dependencies": {
+        "@inertiajs/vite": "^3.11.0",
+        "@inertiajs/vue3": "^3.11.0",
+        "@lucide/vue": "^1.86.0",
+        "@tailwindcss/vite": "^4.3.5",
+        "@vitejs/plugin-vue": "^6.1.1",
+        "clsx": "^2.1.1",
+        "concurrently": "^10.1.0",
+        "globe.gl": "^2.46.2",
+        "laravel-vite-plugin": "^3.2.1",
+        "maplibre-gl": "^6.20.0",
+        "tailwind-merge": "^3.7.3",
+        "tailwindcss": "^4.3.5",
+        "topojson-client": "^3.1.0",
+        "typescript": "^5.9.3",
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+        "vue": "^3.5.46",
+        "world-atlas": "^2.0.2"
+    },
+    "devDependencies": {
+        "@laravel/vite-plugin-wayfinder": "^0.1.11",
+        "@types/node": "^22.20.7",
+        "@types/topojson-client": "^3.1.5",
+        "vite-plus": "1.8.0",
+        "vue-tsc": "^3.3.14"
+    },
+    "optionalDependencies": {
+        "@laravel/multiplex": "^0.4.5",
+        "@rollup/rollup-linux-x64-gnu": "4.9.5",
+        "@tailwindcss/oxide-linux-x64-gnu": "^4.3.5",
+        "lightningcss-linux-x64-gnu": "^1.33.0"
+    },
+    "overrides": {
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
+    }
+}

@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme inline {
+    --font-sans:
+        Instrument Sans, ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+/*
+ * The newsroom's theme — dark (made for a wall display too).
+ * Chart colours come from the validated data-viz palette (dark steps);
+ * status colours are reserved for severity and always paired with a label/icon.
+ */
+@theme {
+    --color-surface: #121211;      /* page */
+    --color-panel: #1a1a19;        /* cards = chart surface */
+    --color-line: #2c2c2a;         /* borders, grid */
+    --color-ink: #f0efec;          /* text primary */
+    --color-ink-2: #c3c2b7;        /* text secondary */
+    --color-ink-3: #8a897f;        /* text muted */
+    --color-series-1: #3987e5;     /* blue */
+    --color-series-2: #d95926;     /* orange */
+    --color-good: #0ca30c;
+    --color-warning: #fab219;
+    --color-serious: #ec835a;
+    --color-critical: #d03b3b;
+    /* market direction: up / down. Validated on the dark surface; red/green is hard for
+       colour-blind readers (CVD ΔE 7.1), so it is ALWAYS paired with ▲/▼ and a +/− sign. */
+    --color-up: #0ca30c;
+    --color-down: #e66767;
+}
+
+html.dark { color-scheme: dark; }
+body { background: var(--color-surface); color: var(--color-ink); }
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* model-written Markdown (daily summaries, notes) */
+.prose-ww h1 { font-size: 1.6em; font-weight: 600; line-height: 1.2; margin: 0 0 .6em; }
+.prose-ww h2 { font-size: .8em; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--color-ink-3); margin: 1.4em 0 .4em; }
+.prose-ww h3 { font-weight: 600; margin: 1em 0 .3em; }
+.prose-ww p { margin: .5em 0; line-height: 1.6; }
+.prose-ww ul { margin: .4em 0; padding-left: 1.2em; list-style: disc; }
+.prose-ww li { margin: .25em 0; line-height: 1.5; }
+.prose-ww strong { color: var(--color-ink); }

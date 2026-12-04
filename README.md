@@ -1,0 +1,80 @@
+# Open Newsroom
+
+A self-hosted newsroom that watches the world for you and reports back. It reads the feeds you choose, groups what
+they say into stories, checks the numbers, and puts it on the air: news editions read by a cast of animal reporters,
+with their own voices, on a studio set that runs on any screen in your house.
+
+> Early days. It runs every day at its author's house; this repository is its first public cut. Expect rough edges.
+
+## What it does
+
+- **Reads the sources you pick.** News outlets, Wikipedia, earthquakes, weather, markets, space weather, and more:
+  RSS and JSON feeds plus specialised readers. Each source has a role (first-hand, reporting, aggregator, social,
+  data), so a story counts outlets, not reposts.
+- **Writes stories, not lists.** Headlines that tell the same event are grouped into one story with what is known,
+  the places involved and its history; measured data (a quake, a market move) can start or join a story by itself.
+- **Puts it on the air.** Editions through the day, written by your language model and read by the cast on a
+  studio set: desks for the world, your places, markets, science, tech, with maps, pictures and data cards. Shows
+  between editions: The Rounds (your places), The Long Way Round (everywhere else), On the Hour.
+- **Knows where you are.** Home and the places you care about get their own weather, warnings, local news and
+  reporters. Nothing is located automatically: you name your places.
+- **Watches for trouble.** Storms, quakes, warnings and spikes near your places, with an alert-fatigue guard; urgent
+  ones can be pushed to your phone through ntfy.
+- **Runs on your machines.** Any OpenAI-compatible model server (llama.cpp, Ollama, vLLM, LM Studio), or Claude;
+  any OpenAI-compatible speech server (Kokoro-FastAPI out of the box), ElevenLabs, or captions only. SQLite, one
+  `docker compose up`.
+- **Records itself.** An optional recorder turns each edition into a video for a media library; any edition can be
+  exported as a static web page.
+
+## Quick start
+
+You need Docker, and a language model: a local server such as Ollama or llama.cpp, or an API key.
+
+```sh
+git clone https://github.com/Zaskoda/open-newsroom.git
+cd open-newsroom
+cp .env.example .env
+docker compose run --rm app php artisan newsroom:install
+docker compose up -d
+```
+
+`newsroom:install` asks for the address you will open it at, your model server (it lists the server's models), the
+voices, and your home place by name. Then open http://localhost:8080.
+
+Optional parts, as compose profiles:
+
+```sh
+docker compose --profile voice up -d       # Kokoro-FastAPI on the CPU, for the cast's voices
+docker compose --profile local-llm up -d   # Ollama; then: docker compose exec ollama ollama pull qwen3:8b
+```
+
+## Make it yours
+
+Everything that makes a newsroom one particular newsroom lives in a **pack** (`packs/<name>/`): its name, its
+sources, its cast, its home wording, its interests, its house rules (say, never cover team sports). The `starter`
+pack is a general one with sixteen sources, six of them on. Copy it to start your own and set `NEWSROOM_PACK`.
+
+From the command line:
+
+```sh
+php artisan sources                       # every source: on or off, its health
+php artisan sources on hackernews         # switch one on (or off)
+php artisan sources add rss_mypaper rss https://example.com/feed --name="My Paper" --category=local
+php artisan locations:add "Lisbon" --home --layer=here   # your home place, by name
+```
+
+More: [model providers](docs/MODEL-PROVIDERS.md) · [speech providers](docs/SPEECH-PROVIDERS.md).
+
+## Built with
+
+Laravel, Inertia and Vue, SQLite, Playwright and ffmpeg for the recorder. Data from the many open sources each pack
+lists (USGS, NOAA, Open-Meteo, Wikipedia and others): see each source's own terms.
+
+## Made with AI
+
+Open Newsroom was written with Claude (Anthropic) under its author's direction, and its cast's faces and studio
+backgrounds were made with AI too.
+
+## Licence
+
+MIT, for the code and the art alike. See [LICENSE](LICENSE).
