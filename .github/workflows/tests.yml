@@ -34,8 +34,11 @@ jobs:
       - name: Setup Application
         run: composer setup
 
-      - name: Run CI Checks
-        run: composer ci:check
+      - name: Check the front end's types
+        run: npm run types:check
+
+      - name: Run the tests (SQLite)
+        run: php artisan test
 
   # the same tests on each database server Open Newsroom supports (SQLite runs above)
   databases:

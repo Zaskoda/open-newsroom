@@ -53,18 +53,20 @@ it('sets up Kokoro voices by default, and the sample places when asked', functio
 it('takes a database server: writes its settings with a new password, and says how to start it when it does not answer', function () {
     Http::fake(['*' => Http::response([], 500)]);
     $default = config('database.default');
+    // a kind of database the tests are not running on (the command reconnects the one it is given)
+    [$db, $start] = $default === 'pgsql' ? ['mariadb', 'docker compose --profile mariadb up -d mariadb'] : ['pgsql', 'docker compose --profile postgres up -d postgres'];
 
     $this->artisan('newsroom:install', ['--no-interaction' => true, '--speech' => 'none', '--llm-url' => 'http://models.test',
-        '--db' => 'pgsql', '--db-host' => '127.0.0.1', '--db-port' => '1'])
-        ->expectsOutputToContain('docker compose --profile postgres up -d postgres')->assertFailed();
+        '--db' => $db, '--db-host' => '127.0.0.1', '--db-port' => '1'])
+        ->expectsOutputToContain($start)->assertFailed();
     config(['database.default' => $default]);   // the command pointed this process at the server it could not reach
 
     $env = file_get_contents("{$this->dir}/.env");
-    expect($env)->toContain('DB_CONNECTION=pgsql')->toContain('DB_HOST=127.0.0.1')->toContain('DB_PORT=1')
+    expect($env)->toContain("DB_CONNECTION={$db}")->toContain('DB_HOST=127.0.0.1')->toContain('DB_PORT=1')
         ->toContain('DB_DATABASE=newsroom')->toContain('DB_USERNAME=newsroom')->toMatch('/^DB_PASSWORD=[0-9a-f]{24}$/m');
     // run again: the password is kept
     preg_match('/^DB_PASSWORD=(.+)$/m', $env, $m);
-    $this->artisan('newsroom:install', ['--no-interaction' => true, '--speech' => 'none', '--llm-url' => 'http://models.test', '--db' => 'pgsql'])->assertFailed();
+    $this->artisan('newsroom:install', ['--no-interaction' => true, '--speech' => 'none', '--llm-url' => 'http://models.test', '--db' => $db])->assertFailed();
     config(['database.default' => $default]);
     expect(file_get_contents("{$this->dir}/.env"))->toContain("DB_PASSWORD={$m[1]}")->toContain('DB_PORT=1');
 });
