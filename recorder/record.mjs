@@ -565,7 +565,7 @@ async function special(id, name) {
         });
         await run('ffmpeg', ['-y', '-loglevel', 'error', '-i', full, '-c:v', 'libx264', '-preset', 'slow', '-crf', '30', '-r', '24', '-pix_fmt', 'yuv420p',
             '-profile:v', 'high', '-level', '4.0', '-c:a', 'aac', '-b:a', '80k', '-ac', '1', '-movflags', '+faststart', small]);
-        await run('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '3', '-i', full, '-frames:v', '1', '-q:v', '2', path.join(dir, `${name}-poster.jpg`)]);
+        await run('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '14', '-i', full, '-frames:v', '1', '-q:v', '2', path.join(dir, `${name}-poster.jpg`)]);
         for (const f of [full, small]) log(`saved ${f}: ${((await fs.stat(f)).size / 1048576).toFixed(1)} MB`);
     } finally {
         await fs.rm(tmp, { recursive: true, force: true });

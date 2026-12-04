@@ -4,9 +4,11 @@ A self-hosted newsroom that watches the world for you and reports back. It reads
 they say into stories, checks the numbers, and puts it on the air: news editions read by a cast of animal reporters,
 with their own voices, on a studio set that runs on any screen in your house.
 
-**[See it on the project page →](https://zaskoda.github.io/open-newsroom/)**
+[![Watch the tour: Avery Eyrie, an eagle, and Octavia Inkwell, an octopus, in the studio](docs/images/tour-poster.jpg)](https://zaskoda.github.io/open-newsroom/tour/)
 
-![The studio: Amanda Pandit, a panda, reads the top story: "Open source project makes waves"](docs/images/studio-top-story.jpg)
+**[Watch the tour](https://zaskoda.github.io/open-newsroom/tour/)** (80 s, made and voiced by Open Newsroom itself) ·
+[download the video (MP4)](https://zaskoda.github.io/open-newsroom/tour/video.mp4) ·
+[the project page](https://zaskoda.github.io/open-newsroom/)
 
 > Early days. It runs every day at its author's house; this repository is its first public cut. Expect rough edges.
 
@@ -34,12 +36,14 @@ with their own voices, on a studio set that runs on any screen in your house.
 
 | | |
 |---|---|
+| ![The top story: open source project makes waves](docs/images/studio-top-story.jpg) | ![Field reporters: breaking, nothing broken](docs/images/studio-breaking.jpg) |
+| **The news**, read by the anchor | **Field reporters** follow a story, edition after edition |
 | ![Weather: a hundred percent chance of pull requests](docs/images/studio-weather.jpg) | ![Markets: forks outperform spoons](docs/images/studio-markets.jpg) |
 | **The weather**, with the days ahead | **Markets**, Bitcoin first |
 | ![Today: the hour at a glance](docs/images/today.jpg) | ![Stories: grouped from every outlet's coverage](docs/images/stories.jpg) |
 | **Today**, the world and your places at a glance | **Stories**, grouped from every outlet's coverage |
-| ![The cast: anchors, desks and field reporters](docs/images/cast.jpg) | ![Breaking: nothing broken](docs/images/studio-breaking.jpg) |
-| **The cast**, each reporter with a face and a voice | **Field reporters** follow a story, edition after edition |
+| ![The cast: anchors, desks and field reporters](docs/images/cast.jpg) | ![The voices](docs/images/voices.jpg) |
+| **The cast**, each reporter with a face and a voice | **Voices**, any your speech server has |
 
 Every headline in these pictures is made up: they come from the demo's *Good News* fixtures
 (`php artisan db:seed --class=ParodySeeder`, and the studio at `/shows/demo/play-parody`). Forks really are outperforming

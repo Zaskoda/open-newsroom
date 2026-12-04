@@ -109,8 +109,8 @@ class ParodyEdition
                 $line('field:missy', 'Missy Link', 'Following', 'And the missing link has been found. It was in the README the whole time.',
                     ['type' => 'title', 'title' => 'Missing link found in the README', 'places' => ['Line one']],
                     ['chyron' => 'Missing link found', 'mood' => 'curious']),
-                $line('field:flora', 'Flora Mingo', 'Following', 'On the coast near Mérida, the flamingos stood on one leg in solidarity. Then on the other, out of joy.',
-                    ['type' => 'map', 'places' => ['Celestún', 'Yucatán'], 'countries' => ['Mexico'], 'pins' => [['name' => 'Celestún', 'lat' => 20.86, 'lon' => -90.4]]],
+                $line('field:flora', 'Flora Mingo', 'Following', 'At Lake Nakuru, a million flamingos stood on one leg in solidarity. Then on the other, out of joy.',
+                    ['type' => 'map', 'places' => ['Lake Nakuru'], 'countries' => ['Kenya'], 'pins' => [['name' => 'Lake Nakuru', 'lat' => -0.36, 'lon' => 36.09]]],
                     ['chyron' => 'Flamingos stand in solidarity']),
                 $line('data:dot', 'Dot Parachain', 'Open protocols', 'What shipped this week: one newsroom, four databases, and a cast that works for free. Decided by consensus, which took four minutes.',
                     ['type' => 'list', 'heading' => 'What shipped', 'items' => [

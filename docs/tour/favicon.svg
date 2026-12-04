@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- a globe with a watch ring -->
+  <circle cx="32" cy="32" r="29" fill="#0f1726" stroke="#3987e5" stroke-width="4"/>
+  <circle cx="32" cy="32" r="19" fill="#1d3557"/>
+  <ellipse cx="32" cy="32" rx="8" ry="19" fill="none" stroke="#7fb3ff" stroke-width="2.5"/>
+  <path d="M13 32h38M16 22h32M16 42h32" stroke="#7fb3ff" stroke-width="2.5" fill="none"/>
+  <circle cx="51" cy="13" r="5" fill="#f59e0b"/>
+</svg>

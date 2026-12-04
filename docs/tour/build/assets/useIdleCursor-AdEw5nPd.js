@@ -1,0 +1,1 @@
+import{A as e,B as t,k as n}from"./app-CBsTYlHJ.js";function r(r=3e3){let i=t(!1),a,o=()=>{i.value=!1,clearTimeout(a),a=setTimeout(()=>i.value=!0,r)},s=[`mousemove`,`mousedown`,`touchstart`,`wheel`];return n(()=>{s.forEach(e=>window.addEventListener(e,o,{passive:!0})),o()}),e(()=>{clearTimeout(a),s.forEach(e=>window.removeEventListener(e,o))}),i}export{r as t};

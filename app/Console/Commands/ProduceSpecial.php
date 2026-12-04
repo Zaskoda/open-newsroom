@@ -85,6 +85,9 @@ class ProduceSpecial extends Command
         }
     }
 
+    /** @var array<string, true> the screens copied in this run */
+    private array $copied = [];
+
     /** The studio screen for a line: the brand card, or the named image copied in beside the edition's audio. */
     private function screen(string $name, $disk, int $id, ?string $caption = null): array
     {
@@ -93,8 +96,10 @@ class ProduceSpecial extends Command
             foreach (['png', 'jpg', 'webp'] as $ext) {
                 if (is_file($src = rtrim($dir, '/')."/{$name}.{$ext}")) {
                     $file = "screen-{$name}.{$ext}";
-                    if (! $disk->exists($file)) {
+                    // once per run, always fresh: an id can be reused (a new database), and an old file must not stay
+                    if (! isset($this->copied[$file])) {
                         $disk->put($file, file_get_contents($src));
+                        $this->copied[$file] = true;
                     }
 
                     return ['type' => 'image', 'image' => ['url' => "/broadcast/{$id}/{$file}"], 'caption' => $caption ?? ucfirst($name)];
