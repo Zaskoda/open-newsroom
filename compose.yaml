@@ -29,6 +29,7 @@ services:
     pull_policy: never
     depends_on: [app]
     command: php artisan schedule:work
+    init: true   # schedule:work never reaps the jobs it runs in the background: without an init the zombies pile up until it can't start any
   queue:
     <<: *app
     pull_policy: never
